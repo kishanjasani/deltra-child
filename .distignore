@@ -1,0 +1,52 @@
+# Development and build files
+.DS_Store
+.distignore
+.editorconfig
+.git
+.github
+.gitignore
+.gitattributes
+.nvmrc
+.stylelintrc.json
+
+# Dependency management
+composer.json
+composer.lock
+node_modules
+package-lock.json
+package.json
+vendor
+
+# Code quality tools
+phpcs.xml.dist
+.phpcs.xml
+phpunit.xml
+phpunit.xml.dist
+
+# IDE and editor files
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Build scripts
+theme-utils.mjs
+webpack.config.js
+gulpfile.js
+Gruntfile.js
+
+# Documentation (keep only essential docs)
+README.md
+
+# Test files
+tests
+*.test.js
+*.spec.js
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+circle.yml
